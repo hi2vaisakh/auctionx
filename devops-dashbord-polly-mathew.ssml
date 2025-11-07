@@ -1,136 +1,132 @@
 <speak>
-    <voice name="Matthew">
-        <prosody rate="medium" pitch="medium">
-            <emphasis level="moderate">We welcome you to the Nissan Global DevOps Dashboard</emphasis>, 
-            <break time="300ms"/>
-            a centralized intelligence platform integrating Jira, Jenkins, Bitbucket, SonarQube, <phoneme alphabet="ipa" ph="ˈeɪ.dʌbəl.juː.ɛs">AWS</phoneme>, and Confluence. 
-            <break time="500ms"/>
-            
-            This dashboard provides real-time visibility into the software delivery lifecycle. 
-            <break time="400ms"/>
-            Users can sign in with their Nissan credentials. 
-            <break time="300ms"/>
-            The dashboard intelligently adapts to each user's role, displaying a personalised sidebar with custom-tailored views for managers, developers, and administrators.
-            <break time="600ms"/>
-            
-            <emphasis level="strong">The key point is</emphasis> that this dashboard provides <emphasis level="moderate">four critical metrics</emphasis> of a Software Development Life Cycle: 
-            <break time="200ms"/>
-            Global platform Jira users, Projects, Bitbucket, and Confluence spaces. 
-            <break time="300ms"/>
-            Clicking on any of these metrics for a detailed analysis.
-            <break time="500ms"/>
-            
-            Regional distribution of Bitbucket, Confluence, and Jira is also provided for their use in <phoneme alphabet="ipa" ph="ɛn.ɛm.ɛl">NML</phoneme>, Americas, and <phoneme alphabet="ipa" ph="ˈæm.i.oʊ">AMIEO</phoneme>.
-            <break time="400ms"/>
-            
-            The License utilisation button shows available licenses and their usages with visual charts displaying a regional breakdown.
-            <break time="600ms"/>
-            
-            <emphasis level="moderate">The DevOps Maturity assessment scores</emphasis> is calculated on a <say-as interpret-as="cardinal">0</say-as> to <say-as interpret-as="cardinal">100</say-as> scale across six categories: 
-            <break time="200ms"/>
-            Continuous Integration, 
-            <break time="100ms"/>
-            Continuous Delivery, 
-            <break time="100ms"/>
-            Infrastructure as Code, 
-            <break time="100ms"/>
-            Monitoring and Logging, 
-            <break time="100ms"/>
-            Security Integration, 
-            <break time="100ms"/>
-            and Collaboration Practices.
-            <break time="500ms"/>
-            
-            Regional heat maps shows the maturity distribution, identifying high-performing teams and areas that require special attention for improvement.
-            <break time="600ms"/>
-            
-            <emphasis level="moderate">Production Release Insights</emphasis> analyses the deployment frequency and their success rates, which gives visibility into their release velocity.
-            <break time="400ms"/>
-            
-            DevOps Adoption Rate display the tool integration across Nissan project portfolio.
-            <break time="300ms"/>
-            
-            The Project Leaderboard showcases top-performing teams.
-            <break time="300ms"/>
-            
-            <phoneme alphabet="ipa" ph="ˈeɪ.dʌbəl.juː.ɛs">AWS</phoneme> Service Adoption Overview maps <say-as interpret-as="cardinal">60</say-as>-plus cloud services, helping optimize cloud spend.
-            <break time="500ms"/>
-            
-            The <phoneme alphabet="ipa" ph="dɛvˈsɛkˌɑps">DevSecOps</phoneme> View provides deep-dive analysis for individual projects.
-            <break time="700ms"/>
-            
-            <emphasis level="moderate">The Jira Section</emphasis> delivers real-time sprint analytics to visualize sprint progress
-            <break time="300ms"/>
-            Issue type distribution reveals whether teams are focused on features, bugs, or technical debt.
-            <break time="300ms"/>
-            
-            Priority breakdowns ensure critical work receives attention.
-            <break time="300ms"/>
-            
-            Team velocity charts track story points delivered over time, helping with capacity planning.
-            <break time="300ms"/>
-            
-            Sprint reports can be exported to <prosody rate="slow"><say-as interpret-as="characters">PDF</say-as></prosody> for stakeholder reviews.
-            <break time="700ms"/>
-            
-            <emphasis level="moderate">The Jenkins Section</emphasis> monitors continuous integration and deployment pipelines.
-            <break time="300ms"/>
-            Users can filter by environment: non-prod, prod, or no-environment builds.
-            <break time="300ms"/>
-            
-            <emphasis level="moderate">Build success rates</emphasis> are tracked over time, highlighting stability trends.
-            <break time="300ms"/>
-            
-            Build duration analytics identify slow pipelines.
-            <break time="300ms"/>
-            
-            Agent distribution shows workload across Jenkins workers.
-            <break time="300ms"/>
-            
-            Pipeline stages success rates drill into where failures occur, whether in compilation, testing, or deployment phases.
-            <break time="700ms"/>
-            
-            <emphasis level="moderate">Bitbucket analytics</emphasis> reveal repository health and collaboration patterns.
-            <break time="300ms"/>
-            This dashboard track all repositories, branches, and pull request metrics: merged, open, and declined.
-            <break time="300ms"/>
-            
-            Commit activity over the last seven days shows development velocity.
-            <break time="300ms"/>
-            
-            Top contributors are ranked by code additions and deletions.
-            <break time="300ms"/>
-            
-            Code review turnaround time metrics help optimize review processes.
-            <break time="700ms"/>
-            
-            <emphasis level="moderate">The Deployment Section</emphasis> currently pulls infrastructure details from CloudFormation stack outputs, showing repository-wise environment breakdown.
-            <break time="700ms"/>
-            
-            <emphasis level="moderate">The Ranked Projects Dashboard</emphasis> presents a comprehensive maturity assessment across Nissan portfolio.
-            <break time="300ms"/>
-            Projects are ranked by total score, from <say-as interpret-as="cardinal">0</say-as> to <say-as interpret-as="cardinal">100</say-as>, based on six assessment categories.
-            <break time="300ms"/>
-            
-            Advanced filtering allows users to view by region, maturity level—advanced, intermediate, or basic—and custom score ranges.
-            <break time="300ms"/>
-            
-            Export to <prosody rate="slow"><say-as interpret-as="characters">CSV</say-as></prosody> functionality enables offline analysis and executive reporting.
-            <break time="800ms"/>
-            
-            <prosody pitch="high" rate="medium">
-                <emphasis level="strong">The Nissan DevOps Dashboard transforms data into decision intelligence</emphasis>
-            </prosody>
-            <break time="300ms"/>
-            by providing comprehensive visibility, actionable insights, and continuous improvement tracking, 
-            <break time="300ms"/>
-            thereby empowering developers to deliver software faster, safer, and with higher quality.
-            <break time="600ms"/>
-            
-            In this dashboard, <emphasis level="moderate">the engineering excellence is measured and managed.</emphasis>
-            <break time="800ms"/>
-            
-            <prosody rate="slow">Thank you.</prosody>
-        </prosody>
-    </voice>
+    <prosody rate="medium">
+        <emphasis level="moderate">We welcome you to the Nissan Global DevOps Dashboard</emphasis>, 
+        <break time="300ms"/>
+        a centralized intelligence platform integrating Jira, Jenkins, Bitbucket, SonarQube, <sub alias="A W S">AWS</sub>, and Confluence. 
+        <break time="500ms"/>
+        
+        This dashboard provides real-time visibility into the software delivery lifecycle. 
+        <break time="400ms"/>
+        Users can sign in with their Nissan credentials. 
+        <break time="300ms"/>
+        The dashboard intelligently adapts to each user's role, displaying a personalised sidebar with custom-tailored views for managers, developers, and administrators.
+        <break time="600ms"/>
+        
+        <emphasis level="strong">The key point is</emphasis> that this dashboard provides <emphasis level="moderate">four critical metrics</emphasis> of a Software Development Life Cycle: 
+        <break time="200ms"/>
+        Global platform Jira users, Projects, Bitbucket, and Confluence spaces. 
+        <break time="300ms"/>
+        Clicking on any of these metrics for a detailed analysis.
+        <break time="500ms"/>
+        
+        Regional distribution of Bitbucket, Confluence, and Jira is also provided for their use in <sub alias="N M L">NML</sub>, Americas, and <sub alias="A M I E O">AMIEO</sub>.
+        <break time="400ms"/>
+        
+        The License utilisation button shows available licenses and their usages with visual charts displaying a regional breakdown.
+        <break time="600ms"/>
+        
+        <emphasis level="moderate">The DevOps Maturity assessment scores</emphasis> is calculated on a zero to one hundred scale across six categories: 
+        <break time="200ms"/>
+        Continuous Integration, 
+        <break time="100ms"/>
+        Continuous Delivery, 
+        <break time="100ms"/>
+        Infrastructure as Code, 
+        <break time="100ms"/>
+        Monitoring and Logging, 
+        <break time="100ms"/>
+        Security Integration, 
+        <break time="100ms"/>
+        and Collaboration Practices.
+        <break time="500ms"/>
+        
+        Regional heat maps shows the maturity distribution, identifying high-performing teams and areas that require special attention for improvement.
+        <break time="600ms"/>
+        
+        <emphasis level="moderate">Production Release Insights</emphasis> analyses the deployment frequency and their success rates, which gives visibility into their release velocity.
+        <break time="400ms"/>
+        
+        DevOps Adoption Rate display the tool integration across Nissan project portfolio.
+        <break time="300ms"/>
+        
+        The Project Leaderboard showcases top-performing teams.
+        <break time="300ms"/>
+        
+        <sub alias="A W S">AWS</sub> Service Adoption Overview maps sixty-plus cloud services, helping optimize cloud spend.
+        <break time="500ms"/>
+        
+        The DevSecOps View provides deep-dive analysis for individual projects.
+        <break time="700ms"/>
+        
+        <emphasis level="moderate">The Jira Section</emphasis> delivers real-time sprint analytics to visualize sprint progress.
+        <break time="300ms"/>
+        Issue type distribution reveals whether teams are focused on features, bugs, or technical debt.
+        <break time="300ms"/>
+        
+        Priority breakdowns ensure critical work receives attention.
+        <break time="300ms"/>
+        
+        Team velocity charts track story points delivered over time, helping with capacity planning.
+        <break time="300ms"/>
+        
+        Sprint reports can be exported to <say-as interpret-as="characters">PDF</say-as> for stakeholder reviews.
+        <break time="700ms"/>
+        
+        <emphasis level="moderate">The Jenkins Section</emphasis> monitors continuous integration and deployment pipelines.
+        <break time="300ms"/>
+        Users can filter by environment: non-prod, prod, or no-environment builds.
+        <break time="300ms"/>
+        
+        <emphasis level="moderate">Build success rates</emphasis> are tracked over time, highlighting stability trends.
+        <break time="300ms"/>
+        
+        Build duration analytics identify slow pipelines.
+        <break time="300ms"/>
+        
+        Agent distribution shows workload across Jenkins workers.
+        <break time="300ms"/>
+        
+        Pipeline stages success rates drill into where failures occur, whether in compilation, testing, or deployment phases.
+        <break time="700ms"/>
+        
+        <emphasis level="moderate">Bitbucket analytics</emphasis> reveal repository health and collaboration patterns.
+        <break time="300ms"/>
+        This dashboard track all repositories, branches, and pull request metrics: merged, open, and declined.
+        <break time="300ms"/>
+        
+        Commit activity over the last seven days shows development velocity.
+        <break time="300ms"/>
+        
+        Top contributors are ranked by code additions and deletions.
+        <break time="300ms"/>
+        
+        Code review turnaround time metrics help optimize review processes.
+        <break time="700ms"/>
+        
+        <emphasis level="moderate">The Deployment Section</emphasis> currently pulls infrastructure details from CloudFormation stack outputs, showing repository-wise environment breakdown.
+        <break time="700ms"/>
+        
+        <emphasis level="moderate">The Ranked Projects Dashboard</emphasis> presents a comprehensive maturity assessment across Nissan portfolio.
+        <break time="300ms"/>
+        Projects are ranked by total score, from zero to one hundred, based on six assessment categories.
+        <break time="300ms"/>
+        
+        Advanced filtering allows users to view by region, maturity level: advanced, intermediate, or basic, and custom score ranges.
+        <break time="300ms"/>
+        
+        Export to <say-as interpret-as="characters">CSV</say-as> functionality enables offline analysis and executive reporting.
+        <break time="800ms"/>
+        
+        <emphasis level="strong">The Nissan DevOps Dashboard transforms data into decision intelligence</emphasis>
+        <break time="300ms"/>
+        by providing comprehensive visibility, actionable insights, and continuous improvement tracking, 
+        <break time="300ms"/>
+        thereby empowering developers to deliver software faster, safer, and with higher quality.
+        <break time="600ms"/>
+        
+        In this dashboard, <emphasis level="moderate">the engineering excellence is measured and managed.</emphasis>
+        <break time="800ms"/>
+        
+        <prosody rate="slow">Thank you.</prosody>
+    </prosody>
 </speak>
